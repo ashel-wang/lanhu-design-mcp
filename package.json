@@ -1,0 +1,33 @@
+{
+  "name": "lanhu-design-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency Lanhu (蓝湖) MCP Server, CLI & Agent Skill for 1:1 pixel-perfect Design-to-Code via Chrome CDP",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "lanhu-design-mcp": "./bin/lanhu-design-mcp.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "lanhu",
+    "蓝湖",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "design-to-code",
+    "d2c",
+    "ai-agent",
+    "agent-skill",
+    "claude-code",
+    "cursor",
+    "codex",
+    "cdp",
+    "figma",
+    "ui"
+  ]
+}
